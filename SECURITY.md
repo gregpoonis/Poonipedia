@@ -1,6 +1,6 @@
 # Security Policy
 
-Import Super Security...
+Importing Super Security...
 
 Loading 10%
 
